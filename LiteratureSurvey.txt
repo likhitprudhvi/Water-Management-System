@@ -1,0 +1,12 @@
+Literature Survey – Water Management System
+
+Modern water management systems utilize IoT, sensors, and automation to reduce wastage and improve efficiency. Smart water systems monitor flow rate, detect leakage, and allow automated dispensing.
+
+In agriculture, automated irrigation systems using soil sensors reduce water usage significantly. Urban water management employs smart meters and predictive analytics for efficient distribution. Industries implement recycling and monitoring systems to minimize consumption.
+
+Advanced techniques such as machine learning and cloud platforms improve leak detection and water quality monitoring.
+
+Despite technological advances, challenges such as high cost and infrastructure limitations remain.
+
+Conclusion:
+Smart water management improves sustainability and resource optimization. Continued development is required for affordable deployment.
